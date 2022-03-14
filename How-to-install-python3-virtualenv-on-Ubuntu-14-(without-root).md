@@ -1,0 +1,32 @@
+Welcome to the KESA wiki!
+> We recommend python's virtual environment, I think it is lighter than Anaconda, and it is easy to create different virtual environments for different projects. I think it is more suitable for researchers.
+
+## 1. install python (take python 3.6.5 for example)
+### 1.1 download
+> `wget https://www.python.org/ftp/python/3.6.5/Python-3.6.5.tgz`  
+> `tar xvf Python-3.6.5.tgz`  
+> `cd Python-3.6.5`
+### 1.2 config
+> `./configure --enable-optimizations --with-ensurepip=install  --enable-loadable-sqlite-extensions  --prefix $HOME/.python3.6.5`  
+> `--enable-loadable-sqlite-extensions`: used for enable sqlite3, otherwise, no module named _sqlite3 will report  
+> `--prefix $HOME/.python3.6.5`: install python to this path, it is necessary for non-root user
+### 1.3 compile
+> `make -j 8`  
+> `-j`: distributed process
+### 1.4 install
+> `make install`
+### 1.5 config python path
+> `vi ~/.bashrc`  
+> add `export PATH=$HOME/.python3.6.5/bin:$PATH` (path is same to the above)  
+> `source ~/.bashrc`
+
+## 2. create python virtual environment
+### 2.1 create
+> after python 3.6.5 is installed  
+> `python3 -m venv myvirtualenvname`
+### 2.2 activate
+> `source myvirtualenvname/bin/activate`
+### 2.3 deactivate
+> just `deactivate`
+## 3. install packages you need just in this project
+> `pip install -r requirements.txt`
