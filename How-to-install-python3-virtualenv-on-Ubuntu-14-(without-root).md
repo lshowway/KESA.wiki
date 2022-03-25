@@ -3,7 +3,8 @@ Welcome to the KESA wiki!
 
 ## 1. install python (take python 3.6.5 for example)
 ### 1.1 download
-> `wget https://www.python.org/ftp/python/3.6.5/Python-3.6.5.tgz`  
+> `wget https://www.python.org/ftp/python/3.6.5/Python-3.6.5.tgz`    
+> (Update!) we recommend 3.7.5 `wget https://www.python.org/ftp/python/3.7.5/Python-3.7.5.tgz`, because with 3.6.5 version, when num_words is set to more than 0 on dataload torch, it will report `signal number 32 out of range` error.  
 > `tar xvf Python-3.6.5.tgz`  
 > `cd Python-3.6.5`
 ### 1.2 config
