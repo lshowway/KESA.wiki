@@ -8,7 +8,7 @@ Welcome to the KESA wiki!
 > `tar xvf Python-3.6.5.tgz`  
 > `cd Python-3.6.5`
 ### 1.2 config
-> `./configure --enable-optimizations --with-ensurepip=install  --enable-loadable-sqlite-extensions  --prefix $HOME/.python3.6.5`  
+> `./configure --enable-optimizations --with-ensurepip=install  --enable-loadable-sqlite-extensions  --prefix $HOME/.python3.6.5 --with-openssl=$HOME/.openssl`  
 > `--enable-loadable-sqlite-extensions`: used for enable sqlite3, otherwise, no module named _sqlite3 will report  
 > `--prefix $HOME/.python3.6.5`: install python to this path, it is necessary for non-root user
 ### 1.3 compile
