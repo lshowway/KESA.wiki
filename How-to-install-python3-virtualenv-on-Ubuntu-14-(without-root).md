@@ -13,6 +13,7 @@ Welcome to the KESA wiki!
 ### 0.5 config path
 > `export PATH=/home/LAB/zhaoqh/.openssl-3.1.0/bin:$PATH`
 
+
 ## 1. install python (take python 3.6.5 for example)
 ### 1.1 download
 > `wget https://www.python.org/ftp/python/3.6.5/Python-3.6.5.tgz`    
@@ -23,11 +24,16 @@ Welcome to the KESA wiki!
 > `./configure --enable-optimizations --with-ensurepip=install  --enable-loadable-sqlite-extensions  --prefix=$HOME/.python3.6.5 --with-openssl=$HOME/.openssl-3.1.0`  
 > `--enable-loadable-sqlite-extensions`: used for enable sqlite3, otherwise, no module named _sqlite3 will report  
 > `--prefix $HOME/.python3.6.5`: install python to this path, it is necessary for non-root user
-### 1.3 compile
+### 1.3 compile & modify openssl path
 > `make -j 8`  
 > `-j`: distributed process
 ### 1.4 install
 > `make install`
+> vi Python3.10.8/Module/Setup, and uncomment 4 lines 
+OPENSSL=/home/LAB/zhaoqh/.openssl-3.1.0
+_ssl _ssl.c \
+    -I$(OPENSSL)/include -L$(OPENSSL)/lib64 \
+    -lssl -lcrypto
 ### 1.5 config python path
 > `vi ~/.bashrc`  
 > add `export PATH=$HOME/.python3.6.5/bin:$PATH` (path is same to the above)  
