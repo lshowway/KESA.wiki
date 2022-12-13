@@ -1,5 +1,17 @@
 Welcome to the KESA wiki!
 > We recommend python's virtual environment, I think it is lighter than Anaconda, and it is easy to create different virtual environments for different projects. I think it is more suitable for researchers.
+## 0. install openssl (if the openssl version is two low, pip install shows SSL/TSL error)
+### 0.1 download
+> `wget https://www.openssl.org/source/openssl-3.1.0-alpha1.tar.gz`
+### 0.2 config
+> `./config --prefix=/home/LAB/zhaoqh/.openssl-3.1.0 --openssldir=/home/LAB/zhaoqh/.openssl-3.1.0`
+### 0.3 compile
+> `make`
+> `make test` (should be All tests successful.)
+### 0.4 install
+> `make install`
+### 0.5 config path
+> `export PATH=/home/LAB/zhaoqh/.openssl-3.1.0/bin:$PATH`
 
 ## 1. install python (take python 3.6.5 for example)
 ### 1.1 download
