@@ -28,7 +28,7 @@ Welcome to the KESA wiki!
 > `make -j 8`  
 > `-j`: distributed process
 ### 1.4 install
-> `make install`
+> `make install`  
 > vi Python3.10.8/Module/Setup  
 > and uncomment 4 lines:  
 > OPENSSL=/home/LAB/zhaoqh/.openssl-3.1.0  
