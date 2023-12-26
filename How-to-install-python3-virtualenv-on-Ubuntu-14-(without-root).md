@@ -29,11 +29,12 @@ Welcome to the KESA wiki!
 > `-j`: distributed process
 ### 1.4 install
 > `make install`
-> vi Python3.10.8/Module/Setup, and uncomment 4 lines 
-OPENSSL=/home/LAB/zhaoqh/.openssl-3.1.0
-_ssl _ssl.c \
-    -I$(OPENSSL)/include -L$(OPENSSL)/lib64 \
-    -lssl -lcrypto
+> vi Python3.10.8/Module/Setup  
+> and uncomment 4 lines:  
+> OPENSSL=/home/LAB/zhaoqh/.openssl-3.1.0  
+> _ssl _ssl.c \  
+>    -I$(OPENSSL)/include -L$(OPENSSL)/lib64 \  
+>    -lssl -lcrypto
 ### 1.5 config python path
 > `vi ~/.bashrc`  
 > add `export PATH=$HOME/.python3.6.5/bin:$PATH` (path is same to the above)  
